@@ -3,3 +3,5 @@ Allow: /
 Sitemap: https://empresadepalestras.com.br/sitemap.xml
 
 # Agent/LLM reference: https://empresadepalestras.com.br/llms.txt
+
+# Agent instructions: https://empresadepalestras.com.br/agent-instructions.md
