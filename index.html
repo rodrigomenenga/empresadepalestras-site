@@ -1,578 +1,66 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Empresa de palestras e curadoria de palestrantes | Eventos corporativos</title>
-<meta content="Empresa de palestras e curadoria de palestrantes para eventos corporativos: briefing, shortlist, proposta e escolha segura por objetivo, público, cidade e orçamento." name="description"/>
-<link rel="canonical" href="https://empresadepalestras.com.br/">
-<meta content="index, follow, max-image-preview:large" name="robots"/>
-<meta content="Rodrigo Menenga" name="author"/>
-<meta content="#0B1220" name="theme-color"/>
-<meta content="website" property="og:type"/>
-<meta content="pt_BR" property="og:locale"/>
-<meta content="Empresa de Palestras" property="og:site_name"/>
-<meta content="https://empresadepalestras.com.br/" property="og:url"/>
-<meta content="Empresa de palestras e curadoria de palestrantes | Eventos corporativos" property="og:title"/>
-<meta content="Curadoria de palestrantes para eventos corporativos: transforme objetivo, público, orçamento e risco em uma shortlist defensável." property="og:description"/>
-<meta content="https://empresadepalestras.com.br/assets/img/og.webp" property="og:image"/>
-<meta content="Palestra corporativa em palco, referência visual para curadoria de palestrantes" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Empresa de Palestras" name="twitter:title"/>
-<meta content="Empresa de palestras e curadoria para escolher palestrantes com critério, briefing e proposta clara." name="twitter:description"/>
-<meta content="https://empresadepalestras.com.br/assets/img/og.webp" name="twitter:image"/>
-<link as="font" crossorigin="" href="assets/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/>
-<link as="image" fetchpriority="high" href="assets/img/kenneth-palco-hero-1280.webp" imagesizes="100vw" imagesrcset="assets/img/kenneth-palco-hero-960.webp 960w, assets/img/kenneth-palco-hero-1280.webp 1280w, assets/img/kenneth-palco-hero.webp 1920w" rel="preload"/>
-<link rel="stylesheet" href="assets/css/styles-curadoria-20261128-1.css">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>
-    document.documentElement.classList.add('js');
-    setTimeout(function () { document.documentElement.classList.add('is-ready'); }, 120);
-  </script>
-<!-- GA4 (preservado) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-4TLYWBGTL4"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-4TLYWBGTL4');
-  </script>
-<script type="application/ld+json">
-  {
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empresa de palestras e curadoria de palestrantes</title>
+  <meta name="description" content="Curadoria de palestrantes baseada em processos, objetivo do evento, público, orçamento e risco de contratação.">
+  <link rel="canonical" href="https://empresadepalestras.com.br/">
+  <link rel="help" href="https://empresadepalestras.com.br/agent-instructions.md" type="text/markdown">
+  <link rel="alternate" href="https://empresadepalestras.com.br/llms.txt" type="text/plain" title="LLM instructions">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Rodrigo Menenga">
+  <meta name="theme-color" content="#111827">
+  <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Empresa de Palestras"><meta property="og:url" content="https://empresadepalestras.com.br/"><meta property="og:title" content="Empresa de palestras e curadoria de palestrantes"><meta property="og:description" content="Curadoria de palestrantes baseada em processos, objetivo do evento, público, orçamento e risco de contratação."><meta property="og:image" content="https://empresadepalestras.com.br/assets/img/og.webp">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Empresa de palestras e curadoria de palestrantes"><meta name="twitter:description" content="Curadoria de palestrantes baseada em processos, objetivo do evento, público, orçamento e risco de contratação."><meta name="twitter:image" content="https://empresadepalestras.com.br/assets/img/og.webp">
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles-curadoria-20261129-1.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4TLYWBGTL4"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4TLYWBGTL4');</script>
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://empresadepalestras.com.br/#curadoria",
-      "name": "Curadoria editorial Rodrigo Menenga / Quero um Palestrante",
+      "@id": "https://empresadepalestras.com.br/#org",
+      "name": "Empresa de Palestras",
       "url": "https://empresadepalestras.com.br/",
-      "description": "Curadoria para contratação de palestrantes conforme objetivo do evento, público, orçamento, cidade, data e risco reputacional.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "email": "contrate@porexemplo.pe",
-        "contactType": "sales"
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Grande",
+        "addressRegion": "MS",
+        "addressCountry": "BR"
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://empresadepalestras.com.br/#curadoria-palestrantes",
+      "@type": "WebSite",
+      "@id": "https://empresadepalestras.com.br/#website",
+      "url": "https://empresadepalestras.com.br/",
+      "name": "Empresa de Palestras",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://empresadepalestras.com.br/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://empresadepalestras.com.br/#webpage",
+      "url": "https://empresadepalestras.com.br/",
       "name": "Empresa de palestras e curadoria de palestrantes",
-      "serviceType": "Curadoria e contratação de palestrantes para eventos corporativos",
-      "description": "Serviço editorial/comercial para orientar briefing, shortlist, comparação e proposta de palestrantes para eventos corporativos, convenções, SIPAT, inovação, vendas, liderança, setor público e eventos institucionais.",
-      "provider": {
-        "@id": "https://empresadepalestras.com.br/#curadoria"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Brasil"
-      },
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "RH, marketing, comunicação, eventos, diretoria, compras, entidades, governo, cooperativas e compradores corporativos"
-      },
-      "url": "https://empresadepalestras.com.br/",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "BRL",
-        "lowPrice": "5000",
-        "highPrice": "80000",
-        "description": "Faixas variam por palestrante, reputação, tema, cidade, formato, data, direitos de gravação, preparação e urgência. Keynotes premium, como Kenneth Corrêa quando há fit de IA/estratégia/futuro, podem partir de R$ 30.000."
+      "description": "Curadoria de palestrantes baseada em processos, objetivo do evento, público, orçamento e risco de contratação.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://empresadepalestras.com.br/#website"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://empresadepalestras.com.br/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "O que faz uma empresa de palestras?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Uma boa empresa de palestras ajuda a traduzir objetivo, público, orçamento, cidade, data e restrições em uma shortlist de palestrantes adequados, além de apoiar briefing, proposta e contratação."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A curadoria trabalha com Kenneth Corrêa e Tony Ventura?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim, quando fizer sentido para o briefing. Kenneth tende a entrar como opção premium em IA, inovação, estratégia e futuro; Tony pode entrar em contextos genéricos/QPS adequados ao evento. Outros nomes dependem do objetivo e orçamento."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quanto custa contratar palestrante por curadoria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não existe preço único. O investimento depende de palestrante, tema, cidade, data, formato, customização, gravação e urgência. Keynotes premium podem partir de R$ 30.000; opções de nicho podem estar em faixas menores."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como pedir uma shortlist?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Envie empresa, cidade/UF, data prevista, perfil do público, objetivo do evento, tema desejado e referência de orçamento. Isso permite responder com rota de nomes e próximos passos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A curadoria substitui agência de eventos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. Ela foca escolha de palestrante, briefing, proposta e fit de conteúdo. Produção, cenografia, RSVP e logística ampla continuam com a agência ou equipe de eventos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dá para comparar mais de um nome?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim. A função da curadoria é justamente comparar opções por fit, risco, repertório, cachê, disponibilidade e capacidade de defender a escolha internamente."
-          }
-        }
-      ]
     }
   ]
-}
-  </script>
+}</script>
+  
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header" data-header="">
-<div class="site-header__inner">
-<a aria-label="Empresa de palestras e curadoria, início" class="brand" href="#topo">
-<span aria-hidden="true" class="brand__dot"></span>
-<span class="brand__name">Empresa de Palestras</span>
-<span class="brand__by">Curadoria QPS</span>
-</a>
-<nav aria-label="Seções" class="site-nav">
-<a href="#palco">Vídeo</a>
-<a href="#recortes">Recortes</a>
-<a href="#eventos">Eventos</a>
-<a href="#investimento">Investimento</a>
-<a href="#faq">FAQ</a>
-</nav>
-<a class="btn btn--signal btn--sm" data-cta="header" href="#proposta">Pedir proposta</a>
-</div>
-</header>
-<main id="conteudo">
-<!-- HERO -->
-<section aria-labelledby="hero-title" class="hero" data-motion-section="" id="topo">
-<div class="hero__media" data-parallax="0.18">
-<!-- Trocar por foto de palco própria em alta (≥2400px) quando houver: assets/img/hero-palco.webp -->
-<img alt="Kenneth Corrêa no palco durante palestra corporativa, exemplo de keynote premium para curadoria de palestrantes" decoding="async" fetchpriority="high" height="720" sizes="100vw" src="assets/img/kenneth-palco-hero-1280.webp" srcset="assets/img/kenneth-palco-hero-960.webp 960w, assets/img/kenneth-palco-hero-1280.webp 1280w, assets/img/kenneth-palco-hero.webp 1920w" width="1280"/>
-</div>
-<div class="hero__body wrap" data-reveal="">
-<h1 class="hero__title" id="hero-title">
-<span class="hero__line"><span style="--i:0">Empresa de palestras</span></span>
-<span class="hero__line"><span style="--i:1">sem escolha no escuro.</span></span>
-</h1>
-<div aria-hidden="true" class="hero__bar"></div>
-<div class="hero__foot">
-<p class="hero__lead">Curadoria para quem precisa contratar palestra corporativa com menos risco, menos catálogo infinito e mais critério. A página ajuda RH, marketing, comunicação, eventos e diretoria a transformar objetivo, público e orçamento em uma shortlist defensável.</p>
-<div class="hero__actions">
-<a class="btn btn--signal" data-cta="hero" href="#proposta">Pedir proposta</a>
-<a class="btn btn--ghost" data-cta="hero-video" href="#palco">
-<svg aria-hidden="true" height="14" viewbox="0 0 16 16" width="14"><path d="M4 2.5v11l9-5.5z" fill="currentColor"></path></svg>
-              Ver trecho de palco
-            </a>
-<p class="hero__price">Shortlist e proposta <strong>sob consulta</strong></p>
-</div>
-</div>
-</div>
-<div class="creds">
-<ul aria-label="Credenciais do palestrante" class="creds__list wrap">
-<li><strong>MIT</strong><span>Organizações Cognitivas (MIT, 2024)</span></li>
-<li><strong>FGV</strong><span>Professor em programas C-Level</span></li>
-<li><strong>2x TEDx</strong><span>Speaker</span></li>
-<li><strong>150+</strong><span>Apresentações internacionais</span></li>
-<li><strong>Agentes de IA</strong><span>Early Adopter</span></li>
-</ul>
-</div>
-</section>
-<!-- VÍDEO -->
-<section aria-labelledby="palco-title" class="section stage motion-band" data-motion-section="" id="palco">
-<div class="wrap">
-<div class="stage__head" data-reveal="">
-<h2 class="h2" id="palco-title">Antes de contratar, valide linguagem e presença de palco.</h2>
-<p class="lead">Vídeo ajuda a sentir ritmo, clareza e repertório. Depois vem o trabalho que realmente reduz risco: comparar o palestrante com o objetivo do evento, o público, o orçamento e a mensagem que precisa ficar depois.</p>
-</div>
-<div class="stage__videos" data-reveal="">
-<figure class="video video--tall">
-<div class="video__frame" data-title="Kenneth Corrêa: speaker reel" data-yt="pNvNqaqlZ5I">
-<img alt="Capa do speaker reel de Kenneth Corrêa" decoding="async" height="720" loading="lazy" src="https://i.ytimg.com/vi/pNvNqaqlZ5I/maxresdefault.jpg" width="1280"/>
-<button aria-label="Reproduzir speaker reel" class="video__play" type="button">
-<span aria-hidden="true" class="video__icon"><svg viewbox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"></path></svg></span>
-</button>
-</div>
-<figcaption>Speaker reel, versão curta</figcaption>
-</figure>
-<figure class="video video--wide">
-<div class="video__frame" data-start="2760" data-title="Kenneth Corrêa: trecho de palestra sobre IA" data-yt="kt-tmI7ZxyQ">
-<img alt="Capa original do YouTube para trecho de palestra de Kenneth Corrêa" decoding="async" height="720" loading="lazy" src="https://i.ytimg.com/vi/kt-tmI7ZxyQ/maxresdefault.jpg" width="1280"/>
-<button aria-label="Reproduzir trecho de palco" class="video__play" type="button">
-<span aria-hidden="true" class="video__icon"><svg viewbox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"></path></svg></span>
-</button>
-</div>
-<figcaption>Trecho de palco para plateia executiva</figcaption>
-</figure>
-</div>
-<dl class="checks">
-<div><dt>Presença</dt><dd>Vídeo mostra ritmo, clareza e segurança de palco antes de você avançar para orçamento.</dd></div>
-<div><dt>Fit</dt><dd>A curadoria cruza tema, público, formato e objetivo; não só currículo bonito e frase de efeito.</dd></div>
-<div><dt>Risco</dt><dd>A meta é reduzir chance de escolha errada e facilitar defesa interna da contratação.</dd></div>
-</dl>
-</div>
-</section>
-<!-- DOR -->
-<section aria-labelledby="dor-title" class="section pain" data-motion-section="" id="dor">
-<div class="wrap">
-<div class="pain__head" data-reveal="">
-<h2 class="h2 pain__title" id="dor-title">O problema não é falta de nomes. É excesso de opções sem critério.</h2>
-<p class="lead pain__lead">Quem organiza evento responde por uma escolha que será vista por toda a plateia. A curadoria existe para reduzir incerteza, não para empilhar links de palestrantes como se isso fosse estratégia.</p>
-</div>
-<div class="pain__grid stagger" data-reveal="">
-<article class="pain__item">
-<h3 class="h3">Sair do catálogo infinito</h3>
-<p>Lista de nomes sem contexto só transfere trabalho para quem contrata. Curadoria boa filtra pelo que o evento precisa gerar depois.</p>
-</article>
-<article class="pain__item">
-<h3 class="h3">Reduzir risco reputacional</h3>
-<p>Uma palestra desalinhada expõe a organização, desperdiça atenção coletiva e ainda vira comentário ruim no corredor.</p>
-</article>
-<article class="pain__item">
-<h3 class="h3">Defender a escolha internamente</h3>
-<p>Preço, vídeo, repertório, disponibilidade e escopo precisam formar uma narrativa que compras, diretoria e organização consigam aprovar.</p>
-</article>
-</div>
-</div>
-</section>
-<!-- RECORTES -->
-<section aria-labelledby="recortes-title" class="section talks" data-motion-section="" id="recortes">
-<div class="wrap">
-<div class="talks__head" data-reveal="">
-<h2 class="h2" id="recortes-title">Escolha a rota pelo objetivo do evento.</h2>
-<p class="lead">Uma empresa de palestras útil começa pelo briefing: o que o público precisa entender, sentir ou fazer depois? Só então faz sentido comparar nomes, cachês, vídeos e formatos.</p>
-</div>
-<div class="talks__list stagger" data-reveal="">
-<details class="talk" id="rota-keynote-premium" open="">
-<summary>
-<h3 class="talk__title">Keynote premium</h3>
-<p class="talk__hook">Quando a palestra representa a marca, abre convenção, alinha liderança ou precisa virar conversa qualificada depois do evento.</p>
-<span aria-hidden="true" class="talk__toggle"></span>
-</summary>
-<div class="talk__body">
-<div>
-<p class="talk__label">Você recebe</p>
-<ul class="talk__takeaways">
-<li>Prova de palco e reputação</li>
-<li>Narrativa forte para diretoria</li>
-<li>Escopo claro antes da contratação</li>
-</ul>
-</div>
-<div class="talk__side">
-<p><span class="talk__label">Indicado para</span> eventos estratégicos, C-level, clientes e convenções de alto impacto.</p>
-</div>
-</div>
-</details>
-<details class="talk" id="rota-especialista-tematico">
-<summary>
-<h3 class="talk__title">Especialista temático</h3>
-<p class="talk__hook">Quando o público precisa de profundidade em IA, inovação, vendas, liderança, segurança, cooperativismo, setor público ou comportamento.</p>
-<span aria-hidden="true" class="talk__toggle"></span>
-</summary>
-<div class="talk__body">
-<div>
-<p class="talk__label">Você recebe</p>
-<ul class="talk__takeaways">
-<li>Aderência ao tema</li>
-<li>Linguagem compatível com o público</li>
-<li>Menos risco de palestra genérica</li>
-</ul>
-</div>
-<div class="talk__side">
-<p><span class="talk__label">Indicado para</span> eventos com objetivo claro e público segmentado.</p>
-</div>
-</div>
-</details>
-<details class="talk" id="rota-campanha-interna">
-<summary>
-<h3 class="talk__title">Campanha interna</h3>
-<p class="talk__hook">Quando a palestra precisa reforçar uma pauta de RH, segurança, cultura, vendas, atendimento ou transformação.</p>
-<span aria-hidden="true" class="talk__toggle"></span>
-</summary>
-<div class="talk__body">
-<div>
-<p class="talk__label">Você recebe</p>
-<ul class="talk__takeaways">
-<li>Mensagem alinhada à campanha</li>
-<li>Energia para engajar sem virar show vazio</li>
-<li>Briefing para conectar exemplos à empresa</li>
-</ul>
-</div>
-<div class="talk__side">
-<p><span class="talk__label">Indicado para</span> SIPATs, semanas temáticas, kickoffs e encontros internos.</p>
-</div>
-</div>
-</details>
-<details class="talk" id="rota-shortlist-comparativa">
-<summary>
-<h3 class="talk__title">Shortlist comparativa</h3>
-<p class="talk__hook">Quando você precisa comparar opções de forma honesta antes de pedir proposta ou levar para aprovação.</p>
-<span aria-hidden="true" class="talk__toggle"></span>
-</summary>
-<div class="talk__body">
-<div>
-<p class="talk__label">Você recebe</p>
-<ul class="talk__takeaways">
-<li>Critérios de comparação</li>
-<li>Faixas de investimento</li>
-<li>Próximos passos sem pingue-pongue</li>
-</ul>
-</div>
-<div class="talk__side">
-<p><span class="talk__label">Indicado para</span> compradores que precisam justificar escolha e orçamento.</p>
-</div>
-</div>
-</details>
-</div>
-</div>
-</section>
-<!-- FIT POR EVENTO -->
-<section aria-labelledby="eventos-title" class="section fit" data-motion-section="" id="eventos">
-<div class="wrap">
-<div class="fit__head">
-<h2 class="h2" id="eventos-title">Quando faz sentido usar uma curadoria?</h2>
-<p class="lead">Funciona quando você precisa decidir rápido, justificar internamente e evitar a combinação clássica de evento caro com palestra errada — esporte radical corporativo que ninguém pediu.</p>
-</div>
-<ul class="fit__grid stagger" data-reveal="">
-<li class="fit__item">
-<h3 class="h3">Convenções e kickoffs</h3>
-<p>Escolha nomes que sustentem energia, direção e mensagem estratégica sem virar entretenimento solto.</p>
-<a class="fit__link" href="#rota-keynote-premium">Rota indicada: keynote premium</a>
-</li>
-<li class="fit__item">
-<h3 class="h3">Eventos de clientes</h3>
-<p>A palestra precisa gerar percepção de valor para sua marca, não só ocupar a grade.</p>
-<a class="fit__link" href="#rota-especialista-tematico">Rota indicada: especialista temático</a>
-</li>
-<li class="fit__item">
-<h3 class="h3">RH, cultura e SIPAT</h3>
-<p>Pauta interna exige linguagem cuidadosa, aderência ao público e mensagem que sobreviva à semana do evento.</p>
-<a class="fit__link" href="#rota-campanha-interna">Rota indicada: campanha interna</a>
-</li>
-<li class="fit__item">
-<h3 class="h3">Vendas e canais</h3>
-<p>Convenções comerciais precisam de energia, mas também repertório para execução, cliente e liderança.</p>
-<a class="fit__link" href="#rota-especialista-tematico">Rota indicada: especialista temático</a>
-</li>
-<li class="fit__item">
-<h3 class="h3">Governo, entidades e cooperativas</h3>
-<p>Contextos institucionais pedem fit político/editorial, reputação e sensibilidade com público.</p>
-<a class="fit__link" href="#rota-shortlist-comparativa">Rota indicada: shortlist comparativa</a>
-</li>
-<li class="fit__item">
-<h3 class="h3">Diretoria/compras</h3>
-<p>Quando há aprovação interna, a curadoria ajuda a explicar por que aquele nome vale o investimento.</p>
-<a class="fit__link" href="#rota-shortlist-comparativa">Rota indicada: shortlist comparativa</a>
-</li>
-</ul>
-</div>
-</section>
-<!-- PROVA -->
-<section aria-labelledby="kenneth-title" class="section proof motion-band" data-motion-section="" id="kenneth">
-<div class="wrap proof__grid">
-<figure class="portrait" data-parallax="-0.10">
-<div class="portrait__frame">
-<!-- Headshot institucional. Ideal: baixar para assets/img/kenneth-correa.webp e trocar o src. -->
-<img alt="Retrato de Kenneth Corrêa" data-parallax-inner="0.06" decoding="async" height="540" loading="lazy" src="assets/img/kenneth-retrato-2026.webp" width="900"/>
-</div>
-</figure>
-<div class="proof__intro" data-reveal="">
-<h2 class="h2" id="kenneth-title">Como a curadoria escolhe quem sobe ao palco</h2>
-<p class="lead">A curadoria considera fit de tema, prova de palco, reputação, linguagem, disponibilidade e risco operacional. Kenneth Corrêa entra como opção premium para IA, inovação, estratégia e futuro; Tony Ventura pode entrar em contextos genéricos/QPS quando fizer sentido; outros nomes dependem do briefing.</p>
-</div>
-<dl class="proof__facts stagger" data-reveal="">
-<div><dt>Fit</dt><dd>Objetivo do evento, público, tom, formato, cidade, data e restrições</dd></div>
-<div><dt>Prova</dt><dd>Vídeo de palco, reputação, repertório e capacidade de adaptar mensagem</dd></div>
-<div><dt>Opções</dt><dd>Kenneth para IA/estratégia/futuro; Tony em contextos genéricos/QPS; outros nomes conforme briefing</dd></div>
-<div><dt>Risco</dt><dd>Disponibilidade, logística, gravação, contrato, escopo e defesa interna</dd></div>
-<div><dt>Resultado</dt><dd>Shortlist com critério, não catálogo infinito com nomes aleatórios</dd></div>
-</dl>
-</div>
-</section>
-<!-- INVESTIMENTO -->
-<section aria-labelledby="investimento-title" class="section invest" data-motion-section="" id="investimento">
-<div class="wrap">
-<div class="memo" data-reveal="">
-<div class="memo__price">
-<h2 class="h2" id="investimento-title">Quanto custa contratar um palestrante?</h2>
-<p class="memo__value"><span class="memo__ref">Faixas por perfil e escopo</span> sob consulta</p>
-<p>O investimento depende do nome, tema, reputação, cidade, data, formato, customização, direitos de gravação e urgência. Keynotes premium podem partir de R$ 30.000; opções de nicho podem estar em faixas menores.</p>
-</div>
-<div class="memo__cols">
-<div>
-<h3 class="h3">O que você recebe</h3>
-<ul class="memo__list">
-<li>Briefing enxuto para entender objetivo e público</li>
-<li>Rota de nomes por fit, orçamento e risco</li>
-<li>Comparação entre perfis e formatos</li>
-<li>Próximos passos para disponibilidade e proposta</li>
-</ul>
-</div>
-<div>
-<h3 class="h3">O que muda o valor</h3>
-<ul class="memo__list">
-<li>Reputação e demanda do palestrante</li>
-<li>Cidade, deslocamento e janela de agenda</li>
-<li>Customização e reunião de briefing</li>
-<li>Gravação, transmissão e direitos de uso</li>
-<li>Urgência, Q&amp;A, painel ou participação adicional</li>
-</ul>
-</div>
-</div>
-<div class="brief">
-<div class="brief__head">
-<h3 class="h3">Resumo para levar à diretoria</h3>
-<p>Copie e cole no e-mail ou no WhatsApp de quem aprova.</p>
-</div>
-<div aria-label="Resumo da proposta para encaminhar" class="brief__text" id="resumo" tabindex="0"><p>Pedido: curadoria de palestrantes para evento corporativo</p>
-<p>Tema: curadoria de palestrantes para evento corporativo, com shortlist por objetivo, público, orçamento, cidade, data e risco de contratação.</p>
-<p>Como escolher: cruzar objetivo do evento, público, repertório, vídeo de palco, disponibilidade, orçamento e risco reputacional.</p>
-<p>Formato: shortlist e proposta conforme briefing; Kenneth Corrêa, Tony Ventura e outros nomes entram apenas quando fizerem sentido para o contexto.</p>
-<p>Investimento: sob consulta. Keynotes premium podem partir de R$ 30.000; opções de nicho podem estar em faixas menores conforme escopo.</p>
-<p>Referência de palco: https://www.youtube.com/watch?v=kt-tmI7ZxyQ</p>
-<p>Detalhes: https://empresadepalestras.com.br/</p></div>
-<div class="brief__actions">
-<button class="btn btn--ink" data-copy="#resumo" type="button">Copiar resumo</button>
-<button class="btn btn--ink-ghost" data-share="#resumo" type="button">Compartilhar</button>
-<p aria-live="polite" class="brief__status" role="status"></p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- PROPOSTA -->
-<section aria-labelledby="proposta-title" class="section ask" data-motion-section="" id="proposta">
-<div class="wrap ask__grid">
-<div class="ask__intro" data-reveal="">
-<h2 class="h2" id="proposta-title">Peça uma shortlist</h2>
-<p class="lead">Envie empresa, cidade, data, público, objetivo e referência de orçamento. A resposta indica rota recomendada, possíveis perfis de palestrante e próximos passos para disponibilidade/proposta.</p>
-<ol class="steps">
-<li>Você envia cidade, data, público, objetivo e referência de orçamento.</li>
-<li>A curadoria indica rota de perfis e nomes que fazem sentido para o evento.</li>
-<li>Você avança para disponibilidade, proposta e escopo sem catálogo infinito.</li>
-</ol>
-</div>
-<!--
-          CONFIGURAÇÃO DO FORMULÁRIO
-          data-endpoint: URL do Formspree/Fillout/Tally/Worker. Vazio = fallback por e-mail.
-          data-email-user + data-email-domain: destinatário do fallback (separado para não ser reescrito pela ofuscação de e-mail do Cloudflare).
-          data-cc-user + data-cc-domain: cópia opcional.
-          data-whatsapp: opcional, só dígitos com DDI (ex.: 5567999999999). Mostra atalho de WhatsApp na confirmação.
-        -->
-<form class="form" data-cc-domain="gmail.com" data-cc-user="kennethcorrea" data-email-domain="porexemplo.pe" data-email-user="contrate" data-endpoint="/api/lead" data-lead-form="" data-reveal="" data-subject-prefix="[Lead empresadepalestras.com.br]" data-whatsapp="" id="form-proposta" novalidate="">
-<input name="site_origem" type="hidden" value="empresadepalestras.com.br"/>
-<input name="pagina_origem" type="hidden" value="https://empresadepalestras.com.br/"/>
-<input name="utm_source" type="hidden" value=""/>
-<input name="utm_medium" type="hidden" value=""/>
-<input name="utm_campaign" type="hidden" value=""/>
-<input name="utm_term" type="hidden" value=""/>
-<input name="utm_content" type="hidden" value=""/>
-<div class="form__grid">
-<div class="field">
-<label for="f-nome">Nome</label>
-<input autocomplete="name" id="f-nome" name="name" required="" type="text"/>
-<p class="field__error" id="e-nome">Informe seu nome.</p>
-</div>
-<div class="field">
-<label for="f-email">E-mail</label>
-<input autocomplete="email" id="f-email" inputmode="email" name="email" required="" type="email"/>
-<p class="field__error" id="e-email">Informe um e-mail válido.</p>
-</div>
-<div class="field">
-<label for="f-whats">WhatsApp</label>
-<input autocomplete="tel" id="f-whats" inputmode="tel" name="whatsapp" placeholder="(11) 99999-9999" required="" type="tel"/>
-<p class="field__error" id="e-whats">Informe um WhatsApp com DDD.</p>
-</div>
-<div class="field">
-<label for="f-cidade">Cidade/UF</label>
-<input autocomplete="address-level2" id="f-cidade" name="city_state" placeholder="São Paulo/SP" required="" type="text"/>
-<p class="field__error" id="e-cidade">Informe cidade e estado do evento.</p>
-</div>
-<div class="field">
-<label for="f-data">Data prevista</label>
-<input id="f-data" name="event_date_text" placeholder="15/03/2027 ou março de 2027" required="" type="text"/>
-<p class="field__error" id="e-data">Informe a data ou o mês previsto.</p>
-</div>
-<div class="field field--full">
-<label for="f-msg">Contexto <span class="field__opt">opcional</span></label>
-<textarea id="f-msg" name="message_context" placeholder="Objetivo do evento, perfil do público, tema desejado, referência de orçamento e nomes já considerados." rows="4"></textarea>
-</div>
-<div aria-hidden="true" class="field field--trap">
-<label for="f-site">Site</label>
-<input autocomplete="off" id="f-site" name="company_url" tabindex="-1" type="text"/>
-</div>
-</div>
-<div class="form__foot">
-<button class="btn btn--signal btn--lg" type="submit">Enviar pedido de shortlist</button>
-<p class="form__note" data-form-note="">Seus dados são usados só para responder a este pedido.</p>
-</div>
-<div aria-live="polite" class="form__status" data-form-status="" hidden="" role="status"></div>
-</form>
-</div>
-</section>
-<!-- FAQ -->
-<section aria-labelledby="faq-title" class="section faq" id="faq">
-<div class="wrap faq__grid">
-<h2 class="h2" id="faq-title">Perguntas frequentes</h2>
-<div class="faq__list">
-<details class="qa">
-<summary><h3>O que faz uma empresa de palestras?</h3></summary>
-<p>Ajuda a traduzir objetivo, público, orçamento, cidade, data e restrições em uma shortlist de palestrantes adequados, além de apoiar briefing, proposta e contratação.</p>
-</details>
-<details class="qa">
-<summary><h3>Vocês trabalham com Kenneth e Tony?</h3></summary>
-<p>Sim, quando fizer sentido. Kenneth entra como opção premium para IA, inovação, estratégia e futuro; Tony pode entrar em contextos genéricos/QPS. Outros nomes dependem do briefing.</p>
-</details>
-<details class="qa">
-<summary><h3>Quanto custa contratar palestrante?</h3></summary>
-<p>Não existe preço único. Keynotes premium podem partir de R$ 30.000; nomes de nicho podem estar em faixas menores. O valor final depende de tema, reputação, cidade, data, formato, customização e direitos de uso.</p>
-</details>
-<details class="qa">
-<summary><h3>A curadoria substitui agência de eventos?</h3></summary>
-<p>Não. A curadoria foca escolha de palestrante, briefing, proposta e fit de conteúdo. Produção, cenografia e logística ampla seguem com agência ou equipe de eventos.</p>
-</details>
-<details class="qa">
-<summary><h3>Como pedir uma shortlist?</h3></summary>
-<p>Envie empresa, cidade/UF, data prevista, perfil do público, objetivo do evento, tema desejado e referência de orçamento no formulário.</p>
-</details>
-<details class="qa">
-<summary><h3>Dá para comparar mais de um nome?</h3></summary>
-<p>Sim. Comparar opções por fit, cachê, reputação, disponibilidade e risco de contratação é justamente a função da curadoria.</p>
-</details>
-</div>
-</div>
-</section>
-</main>
-<footer class="site-footer">
-<div class="wrap site-footer__inner">
-<p class="brand brand--footer"><span aria-hidden="true" class="brand__dot"></span><span class="brand__name">Empresa de Palestras</span><span class="brand__by">Curadoria QPS</span></p>
-<nav aria-label="Rodapé">
-<a href="#recortes">Recortes</a>
-<a href="#investimento">Investimento</a>
-<a href="#proposta">Pedir proposta</a>
-<a href="https://kennethcorrea.com.br/" rel="me">kennethcorrea.com.br</a>
-</nav>
-<p class="site-footer__legal">© <span data-year="">2026</span> empresadepalestras.com.br</p>
-</div>
-</footer>
-<div aria-hidden="true" class="dock" data-dock="">
-<p class="dock__price">Shortlist <strong>sob consulta</strong></p>
-<a class="btn btn--signal btn--sm" data-cta="dock" href="#proposta" tabindex="-1">Pedir shortlist</a>
-</div>
-<script defer="" src="assets/js/main-curadoria-20261128-1.js"></script>
-</body>
-</html>
+<header class="topbar"><a class="brand" href="index.html"><span>Empresa de</span><strong>Palestras</strong></a><nav class="nav" aria-label="Navegação principal"><a class="active" href="index.html">Início</a><a href="curadoria.html">Curadoria</a><a href="processos.html">Processos</a><a href="palestrantes.html">Palestrantes</a><a href="comissao.html">Comissão</a><a href="quanto-custa.html">Quanto custa</a><a href="contato.html">Contato</a></nav><a class="top-cta" href="https://empresadepalestras.com.br/contato.html#proposta">Pedir curadoria</a></header>
+<main id="conteudo"><section class="hero"><p class="eyebrow">Curadoria de palestrantes</p><h1>Empresa de palestras para escolher o processo certo antes do nome certo.</h1><p class="lead">A escolha de um palestrante não começa por “quem fala sobre X?”. Começa por “que processo o evento precisa destravar?” — decisão, mudança, liderança, vendas, atendimento, inovação, produtividade, cultura ou confiança.</p><div class="hero-actions"><a class="button primary" href="curadoria.html">Como funciona</a><a class="button ghost" href="processos.html">Ver processos</a></div></section><section class="section split"><div><p class="eyebrow">O problema</p><h2>Não falta nome. Falta critério.</h2></div><div><p>Catálogo infinito transfere trabalho para quem contrata. Curadoria começa pelo objetivo do evento, pelo público e pelo risco de errar a escolha.</p><p>Um bom briefing não pergunta só “qual tema?”. Pergunta qual resultado a palestra precisa criar: decisão melhor, mudança, negociação, motivação, produtividade, confiança, vendas, liderança ou outra capacidade.</p></div></section><section class="section"><div class="section-head"><p class="eyebrow">Processos</p><h2>Oito grupos para pensar antes do tema</h2><p>Inspirado na lógica de Alan Weiss: processo vale mais que assunto estreito. O conteúdo muda; o processo de valor pode atravessar setores, públicos e eventos.</p></div><div class="grid"><article class="process-card"><h3>Decisão e estratégia</h3><ul><li>Tomada de decisão</li><li>Planejamento</li><li>Definição de prioridades</li><li>Solução de problemas</li><li>Futurismo</li></ul></article><article class="process-card"><h3>Liderança e equipes</h3><ul><li>Liderança</li><li>Formação de equipes</li><li>Mudança</li><li>Diversidade</li><li>Motivação</li></ul></article><article class="process-card"><h3>Comunicação e influência</h3><ul><li>Habilidades de fala</li><li>Escuta</li><li>Habilidades de escrita</li><li>Uso de mídia</li><li>Construção de imagem</li></ul></article><article class="process-card"><h3>Cliente e mercado</h3><ul><li>Atendimento ao cliente</li><li>Negociação</li><li>Habilidades de vendas</li><li>Networking</li></ul></article><article class="process-card"><h3>Produtividade e execução</h3><ul><li>Gestão do tempo</li><li>Produtividade</li><li>Gestão de carreira</li><li>Criatividade</li></ul></article><article class="process-card"><h3>Ética e cultura</h3><ul><li>Ética</li><li>Espiritualidade</li><li>Humor</li><li>Construção de autoestima</li></ul></article><article class="process-card"><h3>Saúde e segurança humana</h3><ul><li>Saúde e bem-estar</li><li>Abuso de substâncias</li><li>Motivação</li><li>Mudança comportamental</li></ul></article><article class="process-card"><h3>Tecnologia e futuro</h3><ul><li>Tecnologia</li><li>Futurismo</li><li>Criatividade</li><li>Mudança</li></ul></article></div></section><section class="section"><div class="section-head"><p class="eyebrow">Perfis possíveis</p><h2>Kenneth e Tony são opções. Não o catálogo inteiro.</h2><p>A curadoria pode indicar diferentes perfis conforme objetivo, público e orçamento. Em alguns contextos, Kenneth Corrêa ou Tony Ventura fazem sentido. Em outros, o melhor nome pode ser técnico, acadêmico, regional, celebridade ou especialista setorial.</p></div><div class="grid two"><article class="speaker-card"><h3>Kenneth Corrêa</h3><p class="role">IA, inovação, estratégia e organizações cognitivas</p><p>Eventos executivos, C-level, clientes, inovação, tecnologia, futuro dos negócios e transformação organizacional.</p><p><strong>Processos:</strong> Decisão e estratégia, Tecnologia e futuro, Liderança e equipes, Produtividade e execução.</p><p><a class="text-link" href="palestrante-kenneth-correa.html">Ver perfil curatorial →</a></p></article><article class="speaker-card"><h3>Tony Ventura</h3><p class="role">Tecnologia, futuro, comportamento digital e comunicação acessível</p><p>Eventos amplos que precisam traduzir tecnologia, inovação, cultura digital e futuro para públicos diversos.</p><p><strong>Processos:</strong> Tecnologia e futuro, Comunicação e influência, Criatividade, Mudança.</p><p><a class="text-link" href="palestrante-tony-ventura.html">Ver perfil curatorial →</a></p></article></div></section><section class="section"><div class="section-head"><p class="eyebrow">Rotas editoriais</p><h2>Temas viram rotas quando ligados ao processo certo</h2></div><div class="grid four"><article><h3>IA e agentes</h3><p>Quando o evento precisa transformar IA em decisão, produtividade e estratégia.</p><p><a class="text-link" href="https://palestradeia.com.br/">Ver referência →</a></p></article><article><h3>Inovação</h3><p>Quando a organização precisa alinhar futuro, mudança e critérios de ação.</p><p><a class="text-link" href="https://palestrasobreinovacao.com.br/">Ver referência →</a></p></article><article><h3>Convenção de vendas</h3><p>Quando a pauta é energia comercial com direção, cliente e execução.</p><p><a class="text-link" href="https://palestraconvencaodevendas.com.br/">Ver referência →</a></p></article><article><h3>Cooperativas</h3><p>Quando inovação precisa respeitar confiança, cooperados, território e governança.</p><p><a class="text-link" href="https://palestraparacooperativas.com.br/">Ver referência →</a></p></article><article><h3>Prefeituras e setor público</h3><p>Quando IA e inovação precisam de linguagem institucional e responsabilidade pública.</p><p><a class="text-link" href="https://palestranteparaprefeituras.com.br/">Ver referência →</a></p></article><article><h3>SIPAT e CIPA</h3><p>Quando segurança, saúde e comportamento precisam caber no contexto interno.</p><p><a class="text-link" href="https://palestranteparasipat.com.br/">Ver referência →</a></p></article><article><h3>Preço de palestrante</h3><p>Quando o comprador precisa estimar orçamento e comparar propostas.</p><p><a class="text-link" href="https://quantocustapalestrante.com.br/">Ver referência →</a></p></article><article><h3>QPS editorial</h3><p>Referência editorial para temas, perguntas e repertório de palestrantes.</p><p><a class="text-link" href="https://queroumpalestrante.com.br/">Ver referência →</a></p></article></div></section><section class="section proposal" id="proposta"><div class="proposal-copy"><p class="eyebrow">Briefing</p><h2>Peça uma curadoria de palestrante</h2><p>Envie contexto do evento. A resposta pode indicar processos, perfis, nomes possíveis, faixa de investimento e próximos passos. Não é catálogo automático: é curadoria com base no risco e no objetivo do evento.</p></div><form class="form" id="form-proposta" data-lead-form novalidate data-endpoint="/api/lead" data-email-user="contrate" data-email-domain="porexemplo.pe" data-cc-user="kennethcorrea" data-cc-domain="gmail.com" data-subject-prefix="[Lead empresadepalestras.com.br]"><input type="hidden" name="site_origem" value="empresadepalestras.com.br"><input type="hidden" name="pagina_origem" value="https://empresadepalestras.com.br/"><input type="hidden" name="utm_source" value=""><input type="hidden" name="utm_medium" value=""><input type="hidden" name="utm_campaign" value=""><input type="hidden" name="utm_term" value=""><input type="hidden" name="utm_content" value=""><div class="form__grid"><div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="name" type="text" autocomplete="name" required><p class="field__error">Informe seu nome.</p></div><div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="field__error">Informe um e-mail válido.</p></div><div class="field"><label for="f-whats">WhatsApp</label><input id="f-whats" name="whatsapp" type="tel" autocomplete="tel" required><p class="field__error">Informe um WhatsApp com DDD.</p></div><div class="field"><label for="f-cidade">Cidade/UF</label><input id="f-cidade" name="city_state" type="text" required><p class="field__error">Informe cidade e estado.</p></div><div class="field"><label for="f-data">Data prevista</label><input id="f-data" name="event_date_text" type="text" required><p class="field__error">Informe a data ou período.</p></div><div class="field field--full"><label for="f-msg">Contexto <span>opcional</span></label><textarea id="f-msg" name="message_context" rows="5" placeholder="Objetivo, público, tema/processo, orçamento aproximado, nomes considerados, formato e quem aprova."></textarea></div><div class="field field--trap" aria-hidden="true"><label for="f-site">Site</label><input id="f-site" name="company_url" type="text" tabindex="-1" autocomplete="off"></div></div><div class="form__foot"><button class="button primary" type="submit">Enviar pedido de curadoria</button><p class="form__note" data-form-note>Seus dados são usados só para responder a este pedido.</p></div><div class="form__status" role="status" aria-live="polite" data-form-status hidden></div></form></section></main>
+<footer class="footer"><div><strong>Empresa de Palestras</strong><p>Curadoria de palestrantes baseada em objetivo, processo, público e risco de evento.</p></div><nav><a class="active" href="index.html">Início</a><a href="curadoria.html">Curadoria</a><a href="processos.html">Processos</a><a href="palestrantes.html">Palestrantes</a><a href="comissao.html">Comissão</a><a href="quanto-custa.html">Quanto custa</a><a href="contato.html">Contato</a></nav><p class="fine">A curadoria não substitui proposta formal. Valores, disponibilidade, logística e direitos dependem de negociação com cada palestrante ou equipe.</p></footer>
+<script src="assets/js/main-empresa-20261128-1.js" defer></script>
+</body></html>
